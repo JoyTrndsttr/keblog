@@ -4,6 +4,17 @@
 
 ## 已精读论文
 
+### 2026-11-29
+
+- **Predicting Acceptance and Review Effort in Human and Agent Pull Requests**
+  - 简称：[PR Review Effort](https://38-76-161-31.sslip.io/daily-learning/?paper=261129-KartikPansuriya-PRReviewEffort)
+  - Tags：`2026` `Code Review` `Coding Agents` `Leakage` `Empirical SE`
+  - 作者：Kartik Ghanshyambhai Pansuriya、Ehsan Ghorbani、Deepak Singh、Eman Abdullah AlOmar（Stevens Institute of Technology；阅读版本未单列通讯作者）
+  - Venue / 年份：IEEE COMPSAC 2026
+  - DOI / 原文：[10.1109/COMPSAC69091.2026.00052](https://doi.org/10.1109/COMPSAC69091.2026.00052)；[arXiv v1](https://arxiv.org/html/2607.12057v1)
+  - 主题：开单时信息、PR 合并预测、审查开销、作者类型与多数类基线。
+  - 一句话价值：PR 合并和审查负担是不同的标签；高 F1 的背后可能只有有限的排序信号。
+
 ### 2026-11-28
 
 - **How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches**
