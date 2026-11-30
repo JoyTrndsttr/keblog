@@ -2,7 +2,7 @@
 
 这里是论文精读归档的 Markdown 索引。每次完整精读使用独立目录，目录名固定为 `YYMMDD-第一作者英文名-论文简称`。
 
-> 已归档：**105 次精读**，覆盖 **2026-08-03—2026-11-29**。
+> 已归档：**106 次精读**，覆盖 **2026-08-03—2026-11-30**。
 > 去重说明：`Quality Gatekeepers` 在 2026-08-19 与 2026-09-01 各有一次精读，为忠实保留学习历史而分别归档；选新论文时仍按同一 DOI 永久去重。
 
 ## 固定执行计划
@@ -15,6 +15,7 @@
 
 | 精读日期 | 目录 | 论文 | 第一作者 | Venue / 年份 | 状态 |
 |---|---|---|---|---|---|
+| 2026-11-30 | [261130-RenyiZhong-CCISolver](./261130-RenyiZhong-CCISolver/README.md) | CCISolver: End-to-End Detection and Repair of Method-Level Code-Comment Inconsistency | Renyi Zhong | IEEE TSE 2026 | 已精读（arXiv v1；标签审计、五个 RQ、端到端与失败案例） |
 | 2026-11-29 | [261129-KartikPansuriya-PRReviewEffort](./261129-KartikPansuriya-PRReviewEffort/README.md) | Predicting Acceptance and Review Effort in Human and Agent Pull Requests | Kartik Ghanshyambhai Pansuriya | IEEE COMPSAC 2026 | 已精读（arXiv v1；图 1–5、表 I–IV、时间切分与基线） |
 | 2026-11-28 | [261128-AakashGoel-OverEdit](./261128-AakashGoel-OverEdit/README.md) | How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches | Aakash Goel、Benjamin Steenhoek（共同一作） | arXiv 2026 | 已精读（v1；图 1–3、五个 RQ、主要附录对照） |
 | 2026-11-27 | [261127-AoqiHu-RepoEviAgent](./261127-AoqiHu-RepoEviAgent/README.md) | RepoEviAgent: Scalable Synthesis of Evidence-Grounded Repository-Level Question Answering Tasks | Aoqi Hu | arXiv 2026 | 已精读（完整 v1 10 页，图 1–6、表 1–2） |

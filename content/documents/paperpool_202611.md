@@ -4,6 +4,17 @@
 
 ## 已精读论文
 
+### 2026-11-30
+
+- **CCISolver: End-to-End Detection and Repair of Method-Level Code-Comment Inconsistency**
+  - 简称：[CCISolver](https://38-76-161-31.sslip.io/daily-learning/?paper=261130-RenyiZhong-CCISolver)
+  - Tags：`2026` `TSE` `Code Review` `Annotation Reliability` `Dataset Quality` `Code-Comment Inconsistency`
+  - 作者：Renyi Zhong、Yintong Huo、Wenwei Gu、Jinxi Kuang、Zhihan Jiang、Guangba Yu、Yichen Li（通讯）、David Lo、Michael R. Lyu
+  - Venue / 年份：IEEE Transactions on Software Engineering / 2026
+  - DOI / 原文：[10.1109/TSE.2026.3689089](https://doi.org/10.1109/TSE.2026.3689089)；[arXiv v1](https://arxiv.org/html/2506.20558v1)
+  - 主题：方法级代码与注释事实冲突、标签核验、两阶段检测与修复。
+  - 一句话价值：改过注释只能提供候选；分开验证事实矛盾、检测、修复与全流程代价。
+
 ### 2026-11-29
 
 - **Predicting Acceptance and Review Effort in Human and Agent Pull Requests**

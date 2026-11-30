@@ -107,3 +107,4 @@
 - RepoEviAgent: Scalable Synthesis of Evidence-Grounded Repository-Level Question Answering Tasks
 - How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches
 - Predicting Acceptance and Review Effort in Human and Agent Pull Requests
+- CCISolver: End-to-End Detection and Repair of Method-Level Code-Comment Inconsistency
