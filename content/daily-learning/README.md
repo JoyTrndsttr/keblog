@@ -2,7 +2,7 @@
 
 这里是论文精读归档的 Markdown 索引。每次完整精读使用独立目录，目录名固定为 `YYMMDD-第一作者英文名-论文简称`。
 
-> 已归档：**107 次精读**，覆盖 **2026-08-03—2026-12-01**。
+> 已归档：**108 次精读**，覆盖 **2026-08-03—2026-12-02**。
 > 去重说明：`Quality Gatekeepers` 在 2026-08-19 与 2026-09-01 各有一次精读，为忠实保留学习历史而分别归档；选新论文时仍按同一 DOI 永久去重。
 
 ## 固定执行计划
@@ -15,6 +15,7 @@
 
 | 精读日期 | 目录 | 论文 | 第一作者 | Venue / 年份 | 状态 |
 |---|---|---|---|---|---|
+| 2026-12-02 | [261202-AnnemarieWittig-ProductivityMarkers](./261202-AnnemarieWittig-ProductivityMarkers/README.md) | Fragmented Markers, Mixed Results: A Systematic Review of AI Coding Assistants and Developer Productivity | Annemarie Wittig | ASE 2026 | 已精读（生产力测量、证据综合） |
 | 2026-12-01 | [261201-ZijianLuo-TrajectoryReview](./261201-ZijianLuo-TrajectoryReview/README.md) | Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed Code Review | Zijian Luo | arXiv 2026 | 已精读（配对审查、轨迹呈现与成本） |
 | 2026-11-30 | [261130-RenyiZhong-CCISolver](./261130-RenyiZhong-CCISolver/README.md) | CCISolver: End-to-End Detection and Repair of Method-Level Code-Comment Inconsistency | Renyi Zhong | IEEE TSE 2026 | 已精读（arXiv v1；标签审计、五个 RQ、端到端与失败案例） |
 | 2026-11-29 | [261129-KartikPansuriya-PRReviewEffort](./261129-KartikPansuriya-PRReviewEffort/README.md) | Predicting Acceptance and Review Effort in Human and Agent Pull Requests | Kartik Ghanshyambhai Pansuriya | IEEE COMPSAC 2026 | 已精读（arXiv v1；图 1–5、表 I–IV、时间切分与基线） |

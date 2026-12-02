@@ -109,3 +109,4 @@
 - Predicting Acceptance and Review Effort in Human and Agent Pull Requests
 - CCISolver: End-to-End Detection and Repair of Method-Level Code-Comment Inconsistency
 - Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed Code Review
+- Fragmented Markers, Mixed Results: A Systematic Review of AI Coding Assistants and Developer Productivity
