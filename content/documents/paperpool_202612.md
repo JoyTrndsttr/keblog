@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-03
+
+- [CIVER](../daily-learning/261203-XinyuanSong-CIVER/README.md) · Tags：代码审查、目标修复、负对照 · Xinyuan Song 等（原稿未标通讯作者） · arXiv / 2026 · [2610.36010v1](https://arxiv.org/html/2610.36010v1) · 主题：配对验证评论有效性 · 价值：分离目标修复、无关编辑与等价变换，检验审查结论为何改变。
+
 ### 2026-12-02
 
 - [Fragmented Markers, Mixed Results](../daily-learning/261202-AnnemarieWittig-ProductivityMarkers/README.md) · Tags：AI 编码助手、生产力、构念效度 · Annemarie Wittig、Alina Mailach、Norbert Siegmund · ASE 2026 · [DOI](https://doi.org/10.1145/3832783.3834386) · 主题：两阶段系统综述 · 价值：先区分测量对象和报告口径，再解释生产力结果的方向。
