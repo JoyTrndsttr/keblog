@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-04
+
+- [Context Language Models](../daily-learning/261204-RulinShao-ContextLanguageModels/README.md) · Tags：上下文管理、Agent、缓存、强化学习 · Rulin Shao 等（一作兼通讯） · arXiv / 2026 · [2609.37725v1](https://arxiv.org/html/2609.37725v1) · 主题：把实时上下文变成下一轮输入的可编辑状态 · 价值：分开检验状态管理、学习策略与重新计算的成本。
+
 ### 2026-12-03
 
 - [CIVER](../daily-learning/261203-XinyuanSong-CIVER/README.md) · Tags：代码审查、目标修复、负对照 · Xinyuan Song 等（原稿未标通讯作者） · arXiv / 2026 · [2610.36010v1](https://arxiv.org/html/2610.36010v1) · 主题：配对验证评论有效性 · 价值：分离目标修复、无关编辑与等价变换，检验审查结论为何改变。
