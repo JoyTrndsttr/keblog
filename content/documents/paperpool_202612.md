@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-05
+
+- [FineCR](../daily-learning/261205-TaufiqulIslamKhan-FineCR/README.md) · Tags：代码审查、测试有效性、审查评价 · Taufiqul Islam Khan 等（原稿未标通讯作者） · arXiv / 2026 · [2612.01019v1](https://arxiv.org/html/2612.01019v1) · 主题：同一审查轮次的发现与落实 · 价值：将参考问题覆盖、测试证据与补丁要求满足度分开衡量。
+
 ### 2026-12-04
 
 - [Context Language Models](../daily-learning/261204-RulinShao-ContextLanguageModels/README.md) · Tags：上下文管理、Agent、缓存、强化学习 · Rulin Shao 等（一作兼通讯） · arXiv / 2026 · [2609.37725v1](https://arxiv.org/html/2609.37725v1) · 主题：把实时上下文变成下一轮输入的可编辑状态 · 价值：分开检验状态管理、学习策略与重新计算的成本。

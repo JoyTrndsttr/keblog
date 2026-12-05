@@ -2,7 +2,7 @@
 
 这里是论文精读归档的 Markdown 索引。每次完整精读使用独立目录，目录名固定为 `YYMMDD-第一作者英文名-论文简称`。
 
-> 已归档：**110 次精读**，覆盖 **2026-08-03—2026-12-04**。
+> 已归档：**111 次精读**，覆盖 **2026-08-03—2026-12-05**。
 > 去重说明：`Quality Gatekeepers` 在 2026-08-19 与 2026-09-01 各有一次精读，为忠实保留学习历史而分别归档；选新论文时仍按同一 DOI 永久去重。
 
 ## 固定执行计划
@@ -15,6 +15,7 @@
 
 | 精读日期 | 目录 | 论文 | 第一作者 | Venue / 年份 | 状态 |
 |---|---|---|---|---|---|
+| 2026-12-05 | [261205-TaufiqulIslamKhan-FineCR](./261205-TaufiqulIslamKhan-FineCR/README.md) | FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution | Taufiqul Islam Khan | arXiv 2026 | 已精读（审查轮次、测试有效性、评论落实） |
 | 2026-12-04 | [261204-RulinShao-ContextLanguageModels](./261204-RulinShao-ContextLanguageModels/README.md) | Context Language Models | Rulin Shao | arXiv 2026 | 已精读（上下文文件、主动改写、算量与学习策略） |
 | 2026-12-03 | [261203-XinyuanSong-CIVER](./261203-XinyuanSong-CIVER/README.md) | CIVER: Causal Intervention Verification for Reliable Code Review | Xinyuan Song | arXiv 2026 | 已精读（目标修复、负对照、误报过滤） |
 | 2026-12-02 | [261202-AnnemarieWittig-ProductivityMarkers](./261202-AnnemarieWittig-ProductivityMarkers/README.md) | Fragmented Markers, Mixed Results: A Systematic Review of AI Coding Assistants and Developer Productivity | Annemarie Wittig | ASE 2026 | 已精读（生产力测量、证据综合） |
