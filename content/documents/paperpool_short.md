@@ -113,3 +113,4 @@
 - CIVER: Causal Intervention Verification for Reliable Code Review
 - Context Language Models
 - FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution
+- When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization

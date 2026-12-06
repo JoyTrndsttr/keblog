@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-06
+
+- [Gemma Code Graph Audit](../daily-learning/261206-AyeshaShahzad-GemmaCodeGraph/README.md) · Tags：缺陷定位、代码图、语义检索 · Ayesha Shahzad（单作者） · arXiv / 2026 · [2612.04270v1](https://arxiv.org/abs/2612.04270v1) · 主题：相同任务下比较词法、传播和语义检索 · 价值：区分新增来源带来的独有命中、排名挤出与任务线索差异。
+
 ### 2026-12-05
 
 - [FineCR](../daily-learning/261205-TaufiqulIslamKhan-FineCR/README.md) · Tags：代码审查、测试有效性、审查评价 · Taufiqul Islam Khan 等（原稿未标通讯作者） · arXiv / 2026 · [2612.01019v1](https://arxiv.org/html/2612.01019v1) · 主题：同一审查轮次的发现与落实 · 价值：将参考问题覆盖、测试证据与补丁要求满足度分开衡量。
