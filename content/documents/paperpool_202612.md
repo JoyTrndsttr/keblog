@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-10
+
+- [Agentic-Grep](../daily-learning/261210-YichengTao-AgenticGrep/README.md) · Tags：缺陷定位、轨迹反馈、上下文管理 · Yicheng Tao、Jun Araki、Lukas Lange（原稿未标通讯作者） · arXiv / 2026 · [2612.13150v1](https://arxiv.org/abs/2612.13150v1) · 主题：按搜索轨迹重排、裁剪和去重 · 价值：分离原始候选、可见证据与下游定位成本。
+
 ### 2026-12-06
 
 - [Gemma Code Graph Audit](../daily-learning/261206-AyeshaShahzad-GemmaCodeGraph/README.md) · Tags：缺陷定位、代码图、语义检索 · Ayesha Shahzad（单作者） · arXiv / 2026 · [2612.04270v1](https://arxiv.org/abs/2612.04270v1) · 主题：相同任务下比较词法、传播和语义检索 · 价值：区分新增来源带来的独有命中、排名挤出与任务线索差异。
