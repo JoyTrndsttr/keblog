@@ -115,3 +115,4 @@
 - FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution
 - When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization
 - Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization
+- Coding Agents (Don’t) Adhere to Process Requirements

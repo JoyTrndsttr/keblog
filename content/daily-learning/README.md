@@ -2,7 +2,7 @@
 
 这里是论文精读归档的 Markdown 索引。每次完整精读使用独立目录，目录名固定为 `YYMMDD-第一作者英文名-论文简称`。
 
-> 已归档：**113 次精读**，覆盖 **2026-08-03—2026-12-10**。
+> 已归档：**114 次精读**，覆盖 **2026-08-03—2026-12-11**。
 > 去重说明：`Quality Gatekeepers` 在 2026-08-19 与 2026-09-01 各有一次精读，为忠实保留学习历史而分别归档；选新论文时仍按同一 DOI 永久去重。
 
 ## 固定执行计划
@@ -15,6 +15,7 @@
 
 | 精读日期 | 目录 | 论文 | 第一作者 | Venue / 年份 | 状态 |
 |---|---|---|---|---|---|
+| 2026-12-11 | [261211-ZipengLing-AdhereBench](./261211-ZipengLing-AdhereBench/README.md) | Coding Agents (Don’t) Adhere to Process Requirements | Zipeng Ling | arXiv 2026 | 已精读（单条规则干预、过程评分、未触发口径） |
 | 2026-12-10 | [261210-YichengTao-AgenticGrep](./261210-YichengTao-AgenticGrep/README.md) | Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization | Yicheng Tao | arXiv 2026 | 已精读（轨迹反馈重排、证据曝光、模型成本） |
 | 2026-12-06 | [261206-AyeshaShahzad-GemmaCodeGraph](./261206-AyeshaShahzad-GemmaCodeGraph/README.md) | When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization | Ayesha Shahzad | arXiv 2026 | 已精读（图传播、语义检索、配对消融） |
 | 2026-12-05 | [261205-TaufiqulIslamKhan-FineCR](./261205-TaufiqulIslamKhan-FineCR/README.md) | FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution | Taufiqul Islam Khan | arXiv 2026 | 已精读（审查轮次、测试有效性、评论落实） |

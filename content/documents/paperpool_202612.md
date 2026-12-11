@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-11
+
+- [AdhereBench](../daily-learning/261211-ZipengLing-AdhereBench/README.md) · Tags：编码智能体、过程遵循、指令干预 · Zipeng Ling 等（通讯 Zhou Yang） · arXiv / 2026 · [2612.12229v1](https://arxiv.org/abs/2612.12229v1) · 主题：逐条改变流程规则并评估轨迹 · 价值：区分结果正确、要求已触发和过程遵循。
+
 ### 2026-12-10
 
 - [Agentic-Grep](../daily-learning/261210-YichengTao-AgenticGrep/README.md) · Tags：缺陷定位、轨迹反馈、上下文管理 · Yicheng Tao、Jun Araki、Lukas Lange（原稿未标通讯作者） · arXiv / 2026 · [2612.13150v1](https://arxiv.org/abs/2612.13150v1) · 主题：按搜索轨迹重排、裁剪和去重 · 价值：分离原始候选、可见证据与下游定位成本。
