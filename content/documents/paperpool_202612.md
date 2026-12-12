@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-12
+
+- [LLM Shelf Life](../daily-learning/261212-OwenQueen-LLMShelfLife/README.md) · Tags：纵向复测、模型异质性、配对抽样 · Owen Queen、James Zou · arXiv / 2026 · [2612.14811v1](https://arxiv.org/abs/2612.14811v1) · 主题：旧有模型效应随版本如何变化 · 价值：分开记录测量协议、模型版本和效应区间，保留可复核的完整对照。
+
 ### 2026-12-11
 
 - [AdhereBench](../daily-learning/261211-ZipengLing-AdhereBench/README.md) · Tags：编码智能体、过程遵循、指令干预 · Zipeng Ling 等（通讯 Zhou Yang） · arXiv / 2026 · [2612.12229v1](https://arxiv.org/abs/2612.12229v1) · 主题：逐条改变流程规则并评估轨迹 · 价值：区分结果正确、要求已触发和过程遵循。
