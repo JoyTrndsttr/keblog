@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-13
+
+- [Agent Skill Ablation](../daily-learning/261213-MdJuhaerAdittyaPasha-AgentSkillAblation/README.md) · Tags：编码智能体、留一消融、过程指标 · Md Juhaer Adittya Pasha 等（原稿未标通讯作者） · arXiv / 2026 · [2612.12725v1](https://arxiv.org/html/2612.12725v1) · 主题：固定任务后删去 Skill 的单一部分，并比较首次目标编辑与最终修复 · 价值：把看到证据、据此行动与最终正确分开测量。
+
 ### 2026-12-12
 
 - [LLM Shelf Life](../daily-learning/261212-OwenQueen-LLMShelfLife/README.md) · Tags：纵向复测、模型异质性、配对抽样 · Owen Queen、James Zou · arXiv / 2026 · [2612.14811v1](https://arxiv.org/abs/2612.14811v1) · 主题：旧有模型效应随版本如何变化 · 价值：分开记录测量协议、模型版本和效应区间，保留可复核的完整对照。
