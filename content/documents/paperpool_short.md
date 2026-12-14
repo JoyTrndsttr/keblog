@@ -118,3 +118,4 @@
 - Coding Agents (Don’t) Adhere to Process Requirements
 - The Shelf Life of LLM Findings
 - What Makes an Agent Skill Effective?
+- On Coding Agent Issue Localization Accuracy – An Exploratory Study

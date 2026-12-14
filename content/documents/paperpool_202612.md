@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-14
+
+- [Localization Granularity](../daily-learning/261214-AntoninoCoppola-LocalizationGranularity/README.md) · Tags：问题定位、代码智能体、粒度、构念效度 · Antonino Coppola（通讯）等 · ESEM 2026 Emerging Results · [DOI](https://doi.org/10.4230/LIPIcs.ESEM.2026.59) · 主题：在同一组代理补丁上对比包、类、方法的参考变更重合 · 价值：把结构命中、细粒度遗漏与功能正确性分开解释。
+
 ### 2026-12-13
 
 - [Agent Skill Ablation](../daily-learning/261213-MdJuhaerAdittyaPasha-AgentSkillAblation/README.md) · Tags：编码智能体、留一消融、过程指标 · Md Juhaer Adittya Pasha 等（原稿未标通讯作者） · arXiv / 2026 · [2612.12725v1](https://arxiv.org/html/2612.12725v1) · 主题：固定任务后删去 Skill 的单一部分，并比较首次目标编辑与最终修复 · 价值：把看到证据、据此行动与最终正确分开测量。

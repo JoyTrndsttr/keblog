@@ -2,7 +2,7 @@
 
 这里是论文精读归档的 Markdown 索引。每次完整精读使用独立目录，目录名固定为 `YYMMDD-第一作者英文名-论文简称`。
 
-> 已归档：**116 次精读**，覆盖 **2026-08-03—2026-12-13**。
+> 已归档：**117 次精读**，覆盖 **2026-08-03—2026-12-14**。
 > 去重说明：`Quality Gatekeepers` 在 2026-08-19 与 2026-09-01 各有一次精读，为忠实保留学习历史而分别归档；选新论文时仍按同一 DOI 永久去重。
 
 ## 固定执行计划
@@ -15,6 +15,7 @@
 
 | 精读日期 | 目录 | 论文 | 第一作者 | Venue / 年份 | 状态 |
 |---|---|---|---|---|---|
+| 2026-12-14 | [261214-AntoninoCoppola-LocalizationGranularity](./261214-AntoninoCoppola-LocalizationGranularity/README.md) | On Coding Agent Issue Localization Accuracy – An Exploratory Study | Antonino Coppola | ESEM 2026 Emerging Results | 已精读（跨粒度定位、补丁重合、评分口径） |
 | 2026-12-13 | [261213-MdJuhaerAdittyaPasha-AgentSkillAblation](./261213-MdJuhaerAdittyaPasha-AgentSkillAblation/README.md) | What Makes an Agent Skill Effective? | Md Juhaer Adittya Pasha | arXiv 2026 | 已精读（任务专用 Skill、留一消融、过程指标） |
 | 2026-12-12 | [261212-OwenQueen-LLMShelfLife](./261212-OwenQueen-LLMShelfLife/README.md) | The Shelf Life of LLM Findings | Owen Queen | arXiv 2026 | 已精读（旧效果复测、版本异质性、配对抽样） |
 | 2026-12-11 | [261211-ZipengLing-AdhereBench](./261211-ZipengLing-AdhereBench/README.md) | Coding Agents (Don’t) Adhere to Process Requirements | Zipeng Ling | arXiv 2026 | 已精读（单条规则干预、过程评分、未触发口径） |
