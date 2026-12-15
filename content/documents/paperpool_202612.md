@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-15
+
+- [Agent Cost Pitfalls](../daily-learning/261215-MaxReischl-AgentCostPitfalls/README.md) · Tags：编码智能体、缓存计量、顺序平衡、配对复现 · Max Reischl、Alexander Feurer（未标明通讯） · arXiv / 2026 · [2612.15434v1](https://arxiv.org/html/2612.15434v1) · 主题：以框架内程序化工具调用对照量化六类成本测量误差 · 价值：把用量、费用、质量和实验顺序分开，用配对复测校准结论。
+
 ### 2026-12-14
 
 - [Localization Granularity](../daily-learning/261214-AntoninoCoppola-LocalizationGranularity/README.md) · Tags：问题定位、代码智能体、粒度、构念效度 · Antonino Coppola（通讯）等 · ESEM 2026 Emerging Results · [DOI](https://doi.org/10.4230/LIPIcs.ESEM.2026.59) · 主题：在同一组代理补丁上对比包、类、方法的参考变更重合 · 价值：把结构命中、细粒度遗漏与功能正确性分开解释。
