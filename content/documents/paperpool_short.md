@@ -120,3 +120,4 @@
 - What Makes an Agent Skill Effective?
 - On Coding Agent Issue Localization Accuracy – An Exploratory Study
 - Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode
+- Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review

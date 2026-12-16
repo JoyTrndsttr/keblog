@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-16
+
+- [Roblox Code Review](../daily-learning/261216-KushanMehta-RobloxCodeReview/README.md) · Tags：代码审查、生产评估、仓库上下文、缓存 · Kushan Mehta 等（未标明通讯） · arXiv / 2026 · [2612.17494v1](https://arxiv.org/html/2612.17494v1) · 主题：生产审查、分层合并权限与服务成本 · 价值：把早期可见的证据、产出质量和实际使用成本分开验证。
+
 ### 2026-12-15
 
 - [Agent Cost Pitfalls](../daily-learning/261215-MaxReischl-AgentCostPitfalls/README.md) · Tags：编码智能体、缓存计量、顺序平衡、配对复现 · Max Reischl、Alexander Feurer（未标明通讯） · arXiv / 2026 · [2612.15434v1](https://arxiv.org/html/2612.15434v1) · 主题：以框架内程序化工具调用对照量化六类成本测量误差 · 价值：把用量、费用、质量和实验顺序分开，用配对复测校准结论。
