@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-17
+
+- [Auditing the Winner](../daily-learning/261217-JosephMorante-SilentFailBench/README.md) · Tags：编码智能体、选择后验证、评审分歧、仓库留出 · Joseph Morante（未单列通讯） · arXiv / 2026 · [2612.22849v1](https://arxiv.org/abs/2612.22849v1) · 主题：比较评审分歧与现有选择分数的增量预测 · 价值：在真正入选的同批结果上用执行标签核对新信号价值。
+
 ### 2026-12-16
 
 - [Roblox Code Review](../daily-learning/261216-KushanMehta-RobloxCodeReview/README.md) · Tags：代码审查、生产评估、仓库上下文、缓存 · Kushan Mehta 等（未标明通讯） · arXiv / 2026 · [2612.17494v1](https://arxiv.org/html/2612.17494v1) · 主题：生产审查、分层合并权限与服务成本 · 价值：把早期可见的证据、产出质量和实际使用成本分开验证。
