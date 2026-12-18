@@ -2,7 +2,7 @@
 
 这里是论文精读归档的 Markdown 索引。每次完整精读使用独立目录，目录名固定为 `YYMMDD-第一作者英文名-论文简称`。
 
-> 已归档：**120 次精读**，覆盖 **2026-08-03—2026-12-17**。
+> 已归档：**121 次精读**，覆盖 **2026-08-03—2026-12-18**。
 > 去重说明：`Quality Gatekeepers` 在 2026-08-19 与 2026-09-01 各有一次精读，为忠实保留学习历史而分别归档；选新论文时仍按同一 DOI 永久去重。
 
 ## 固定执行计划
@@ -15,6 +15,7 @@
 
 | 精读日期 | 目录 | 论文 | 第一作者 | Venue / 年份 | 状态 |
 |---|---|---|---|---|---|
+| 2026-12-18 | [261218-IssamOukhay-SameIssuesDifferentFixes](./261218-IssamOukhay-SameIssuesDifferentFixes/README.md) | Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches | Issam Oukhay | arXiv 2026 | 已精读（同题配对、生产代码复杂度、静态诊断） |
 | 2026-12-17 | [261217-JosephMorante-SilentFailBench](./261217-JosephMorante-SilentFailBench/README.md) | Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories | Joseph Morante | arXiv 2026 | 已精读（选择后验证、增量 AUROC、仓库留出） |
 | 2026-12-16 | [261216-KushanMehta-RobloxCodeReview](./261216-KushanMehta-RobloxCodeReview/README.md) | Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review | Kushan Mehta | arXiv 2026（工业报告） | 已精读（审查证据、合并门槛、并行缓存） |
 | 2026-12-15 | [261215-MaxReischl-AgentCostPitfalls](./261215-MaxReischl-AgentCostPitfalls/README.md) | Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode | Max Reischl | arXiv 2026 | 已精读（缓存记账、顺序平衡、A/A、成本复现） |

@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-18
+
+- [Same Issues, Different Fixes](../daily-learning/261218-IssamOukhay-SameIssuesDifferentFixes/README.md) · Tags：同题配对、代码质量、补丁复杂度、Pylint · Issam Oukhay 等（未标明通讯） · arXiv / 2026 · [2612.23351v1](https://arxiv.org/html/2612.23351v1) · 主题：比较同题且测试通过的人写和模型补丁 · 价值：用共同基线分离改动范围、控制流和规范诊断。
+
 ### 2026-12-17
 
 - [Auditing the Winner](../daily-learning/261217-JosephMorante-SilentFailBench/README.md) · Tags：编码智能体、选择后验证、评审分歧、仓库留出 · Joseph Morante（未单列通讯） · arXiv / 2026 · [2612.22849v1](https://arxiv.org/abs/2612.22849v1) · 主题：比较评审分歧与现有选择分数的增量预测 · 价值：在真正入选的同批结果上用执行标签核对新信号价值。
