@@ -123,3 +123,4 @@
 - Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review
 - Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories
 - Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches
+- Talking in Code: A Systematic Review of Human–LLM Conversation in Writing and Reviewing Code

@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-19
+
+- [Talking in Code](../daily-learning/261219-MahyarMoghaddam-TalkingInCode/README.md) · Tags：人机对话、代码审查、实验构念、过程指标 · Mahyar T. Moghaddam（通讯）与 Torben Worm · arXiv / 2026 · [2612.25272v1](https://arxiv.org/html/2612.25272v1) · 主题：人机编程与评审对话的失败和验证 · 价值：把固定反馈的产物成功与真人协作的核验负担分开。
+
 ### 2026-12-18
 
 - [Same Issues, Different Fixes](../daily-learning/261218-IssamOukhay-SameIssuesDifferentFixes/README.md) · Tags：同题配对、代码质量、补丁复杂度、Pylint · Issam Oukhay 等（未标明通讯） · arXiv / 2026 · [2612.23351v1](https://arxiv.org/html/2612.23351v1) · 主题：比较同题且测试通过的人写和模型补丁 · 价值：用共同基线分离改动范围、控制流和规范诊断。
