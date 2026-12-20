@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-20
+
+- [Few-Shot Design Matters](../daily-learning/261220-SyrineKhelifi-FewShotDesign/README.md) · Tags：少样本示例、顺序、配对、输入成本 · Syrine Khelifi 等（未标通讯） · arXiv / 2026 · [2612.23213v1](https://arxiv.org/html/2612.23213v1) · 主题：拆开测 GitHub issue 分类示例的数量、身份与顺序 · 价值：区分最佳跨度、典型收益和 token 开销。
+
 ### 2026-12-19
 
 - [Talking in Code](../daily-learning/261219-MahyarMoghaddam-TalkingInCode/README.md) · Tags：人机对话、代码审查、实验构念、过程指标 · Mahyar T. Moghaddam（通讯）与 Torben Worm · arXiv / 2026 · [2612.25272v1](https://arxiv.org/html/2612.25272v1) · 主题：人机编程与评审对话的失败和验证 · 价值：把固定反馈的产物成功与真人协作的核验负担分开。
