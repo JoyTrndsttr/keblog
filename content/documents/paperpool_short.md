@@ -125,3 +125,4 @@
 - Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches
 - Talking in Code: A Systematic Review of Human–LLM Conversation in Writing and Reviewing Code
 - Few-Shot Design Matters: Understanding the Impact on LLM Performance and Cost – A Case Study on GitHub Issue Classification
+- First Come First Served: The Impact of File Position on Code Review

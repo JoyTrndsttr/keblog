@@ -2,7 +2,7 @@
 
 这里是论文精读归档的 Markdown 索引。每次完整精读使用独立目录，目录名固定为 `YYMMDD-第一作者英文名-论文简称`。
 
-> 已归档：**123 次精读**，覆盖 **2026-08-03—2026-12-20**。
+> 已归档：**124 次精读**，覆盖 **2026-08-03—2026-12-21**。
 > 去重说明：`Quality Gatekeepers` 在 2026-08-19 与 2026-09-01 各有一次精读，为忠实保留学习历史而分别归档；选新论文时仍按同一 DOI 永久去重。
 
 ## 固定执行计划
@@ -15,6 +15,7 @@
 
 | 精读日期 | 目录 | 论文 | 第一作者 | Venue / 年份 | 状态 |
 |---|---|---|---|---|---|
+| 2026-12-21 | [261221-EnricoFregnan-FilePosition](./261221-EnricoFregnan-FilePosition/README.md) | First Come First Served: The Impact of File Position on Code Review | Enrico Fregnan | ESEC/FSE 2022（Distinguished Paper） | 已精读（文件顺序、随机对照、评论与检出） |
 | 2026-12-20 | [261220-SyrineKhelifi-FewShotDesign](./261220-SyrineKhelifi-FewShotDesign/README.md) | Few-Shot Design Matters: Understanding the Impact on LLM Performance and Cost – A Case Study on GitHub Issue Classification | Syrine Khelifi | arXiv 2026 | 已精读（示例选择、顺序配对、输入成本） |
 | 2026-12-19 | [261219-MahyarMoghaddam-TalkingInCode](./261219-MahyarMoghaddam-TalkingInCode/README.md) | Talking in Code: A Systematic Review of Human–LLM Conversation in Writing and Reviewing Code | Mahyar T. Moghaddam | arXiv 2026 | 已精读（人机对话、评审、证据口径） |
 | 2026-12-18 | [261218-IssamOukhay-SameIssuesDifferentFixes](./261218-IssamOukhay-SameIssuesDifferentFixes/README.md) | Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches | Issam Oukhay | arXiv 2026 | 已精读（同题配对、生产代码复杂度、静态诊断） |

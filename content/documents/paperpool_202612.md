@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-21
+
+- [First Come First Served](../daily-learning/261221-EnricoFregnan-FilePosition/README.md) · Tags：代码审查、文件顺序、随机实验 · Enrico Fregnan 等（未单列通讯） · ESEC/FSE 2022 · [DOI](https://doi.org/10.1145/3540250.3549177) · 主题：观察评论活动并随机对照缺陷检出 · 价值：把位置、真实检出与评论数量分开。
+
 ### 2026-12-20
 
 - [Few-Shot Design Matters](../daily-learning/261220-SyrineKhelifi-FewShotDesign/README.md) · Tags：少样本示例、顺序、配对、输入成本 · Syrine Khelifi 等（未标通讯） · arXiv / 2026 · [2612.23213v1](https://arxiv.org/html/2612.23213v1) · 主题：拆开测 GitHub issue 分类示例的数量、身份与顺序 · 价值：区分最佳跨度、典型收益和 token 开销。
