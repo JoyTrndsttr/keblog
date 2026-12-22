@@ -2,6 +2,10 @@
 
 ## 已精读论文
 
+### 2026-12-22
+
+- [Interpreting Coding Agents](../daily-learning/261222-IbragimBadertdinov-AgentTrajectories/README.md) · Tags：编码智能体、轨迹量化、同题配对、A/A 对照 · Ibragim Badertdinov（一作兼通讯）与 Alexander Golubev · NeurIPS 2026 IAB Workshop · [2611.17440v1](https://arxiv.org/html/2611.17440v1) · 主题：准确率相近的配置可有不同工作流 · 价值：用同配置拆半校准过程差异，而不是让通过率代理执行过程。
+
 ### 2026-12-21
 
 - [First Come First Served](../daily-learning/261221-EnricoFregnan-FilePosition/README.md) · Tags：代码审查、文件顺序、随机实验 · Enrico Fregnan 等（未单列通讯） · ESEC/FSE 2022 · [DOI](https://doi.org/10.1145/3540250.3549177) · 主题：观察评论活动并随机对照缺陷检出 · 价值：把位置、真实检出与评论数量分开。
